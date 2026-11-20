@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Vendor Ledger",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Vendor Ledger"
+  },
+  "ui5AppDetails": {
+    "appId": "zvendorledger"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_2C0B58DFA1D82B70703371A868BA39DB25F89660_TM",
+    "semanticObject": "zvendor_ledger",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_2C0B58DFA1D82B70703371A868BA39DB25F89660_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Vendor Ledger",
+        "subtitle": "FI"
+      }
+    }
+  ]
+}

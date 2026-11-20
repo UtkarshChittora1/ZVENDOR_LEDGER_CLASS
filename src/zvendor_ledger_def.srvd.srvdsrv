@@ -1,0 +1,4 @@
+@EndUserText.label: 'Vendor Ledger Definition'
+define service ZVENDOR_LEDGER_DEF {
+  expose ZVENDOR_LEDGER_FINAL_CDS as vendor_ledger;
+}
